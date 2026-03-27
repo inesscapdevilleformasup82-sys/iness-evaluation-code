@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Boulot — Café & Espace de Travail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">Café <span>Boulot</span></div>
+    <ul class="nav-links">
+      <li><a href="#menu">Carte</a></li>
+      <li><a href="#workspace">Espace travail</a></li>
+      <li><a href="#horaires">Horaires</a></li>
+      <li><a href="#contact" class="nav-cta">Réserver</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-tag">Paris 11e · Ouvert 7j/7</div>
+      <h1 class="hero-title">
+        Le café<br>où le <em>boulot</em><br>devient plaisir.
+      </h1>
+      <p class="hero-desc">
+        Espresso de spécialité, wifi fiable, ambiance sans chichi.
+        Un endroit où travailler ne rime pas avec solitude.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">Voir la carte</a>
+        <a href="#workspace" class="btn-secondary">Notre espace travail →</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-img-wrapper"></div>
+      <div class="hero-badge">
+        <div class="hero-badge-num">47</div>
+        <div class="hero-badge-label">places assises</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-bar" aria-hidden="true">
+    <div class="marquee-inner">
+      <span class="marquee-item">Espresso de spécialité</span>
+      <span class="marquee-item">Wifi 1 Gbps</span>
+      <span class="marquee-item">Prises partout</span>
+      <span class="marquee-item">Brunch le weekend</span>
+      <span class="marquee-item">Salles privatisables</span>
+      <span class="marquee-item">Viennoiseries fraîches</span>
+      <span class="marquee-item">Espresso de spécialité</span>
+      <span class="marquee-item">Wifi 1 Gbps</span>
+      <span class="marquee-item">Prises partout</span>
+      <span class="marquee-item">Brunch le weekend</span>
+      <span class="marquee-item">Salles privatisables</span>
+      <span class="marquee-item">Viennoiseries fraîches</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <div class="about-img"></div>
+    <div class="about-content reveal">
+      <div class="section-tag">Notre histoire</div>
+      <h2 class="section-title">Né de l'<em>ennui</em> des open spaces.</h2>
+      <p class="section-text">
+        En 2019, Léa et Thomas ont quitté leur startup pour ouvrir l'endroit
+        qu'ils auraient aimé avoir : un café où l'on peut rester des heures
+        sans se sentir coupable, et où le café est vraiment bon.
+      </p>
+      <p class="section-text">
+        Ici, chaque tasse est issue de petits producteurs sélectionnés,
+        chaque plat est cuisiné sur place. Le tout dans un espace pensé
+        pour les créatifs, les indépendants et les curieux.
+      </p>
+      <div class="about-stats">
+        <div>
+          <div class="stat-num">5★</div>
+          <div class="stat-label">500+ avis Google</div>
+        </div>
+        <div>
+          <div class="stat-num">6</div>
+          <div class="stat-label">Origines de café</div>
+        </div>
+        <div>
+          <div class="stat-num">2019</div>
+          <div class="stat-label">Fondé à Paris</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="menu-header reveal">
+      <div class="section-tag">Notre sélection</div>
+      <h2 class="section-title">La carte</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card reveal">
+        <div class="menu-card-icon">☕</div>
+        <div class="menu-card-name">Espresso</div>
+        <div class="menu-card-desc">Blend signature torréfié à Paris, notes de chocolat noir et noisette grillée.</div>
+        <div class="menu-card-price">À partir de 2,50 €</div>
+      </div>
+      <div class="menu-card reveal">
+        <div class="menu-card-icon">🥛</div>
+        <div class="menu-card-name">Flat White</div>
+        <div class="menu-card-desc">Double ristretto, micro-mousse soyeuse. Notre best-seller depuis l'ouverture.</div>
+        <div class="menu-card-price">4,00 €</div>
+      </div>
+      <div class="menu-card reveal">
+        <div class="menu-card-icon">🌿</div>
+        <div class="menu-card-name">Matcha Latte</div>
+        <div class="menu-card-desc">Matcha cérémonial du Japon, lait d'avoine oat barista, sucré à la demande.</div>
+        <div class="menu-card-price">5,50 €</div>
+      </div>
+      <div class="menu-card reveal">
+        <div class="menu-card-icon">🥐</div>
+        <div class="menu-card-name">Croissant beurre</div>
+        <div class="menu-card-desc">Livré chaque matin par notre boulanger du quartier. Feuilletage au beurre AOC.</div>
+        <div class="menu-card-price">2,80 €</div>
+      </div>
+      <div class="menu-card reveal">
+        <div class="menu-card-icon">🥑</div>
+        <div class="menu-card-name">Toast avocat</div>
+        <div class="menu-card-desc">Pain au levain, avocat, feta, graines de courge, huile d'olive sicilienne.</div>
+        <div class="menu-card-price">10,50 €</div>
+      </div>
+      <div class="menu-card reveal">
+        <div class="menu-card-icon">🍋</div>
+        <div class="menu-card-name">Granola bowl</div>
+        <div class="menu-card-desc">Granola maison, yaourt grec, fruits de saison, miel de fleurs.</div>
+        <div class="menu-card-price">9,00 €</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKSPACE -->
+  <section class="workspace" id="workspace">
+    <div class="workspace-content reveal">
+      <div class="section-tag">Pour travailler</div>
+      <h2 class="section-title">Votre bureau du<br><em>quotidien.</em></h2>
+      <p class="section-text">
+        On sait ce dont vous avez besoin : une connexion qui tient, une prise
+        à portée de main, et un café qui ne refroidit pas trop vite.
+        On a tout prévu.
+      </p>
+      <ul class="perks-list">
+        <li class="perk-item"><span class="perk-dot"></span> Wifi symétrique 1 Gbps, sans mot de passe compliqué</li>
+        <li class="perk-item"><span class="perk-dot"></span> Prises et USB-C à chaque table</li>
+        <li class="perk-item"><span class="perk-dot"></span> Salle de réunion privatisable (4–8 personnes)</li>
+        <li class="perk-item"><span class="perk-dot"></span> Casques anti-bruit en prêt gratuit</li>
+        <li class="perk-item"><span class="perk-dot"></span> Lumière naturelle toute la journée</li>
+        <li class="perk-item"><span class="perk-dot"></span> Ambiance sonore curatée, ni trop forte ni absente</li>
+      </ul>
+    </div>
+    <div class="workspace-img"></div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="menu-header reveal">
+      <div class="section-tag">Ce qu'ils en disent</div>
+      <h2 class="section-title">Ils ont trouvé<br>leur <em>bureau</em>.</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <p class="testi-quote">« J'y viens tous les matins depuis deux ans. Le flat white est imbattable et je suis deux fois plus productive qu'au bureau. »</p>
+        <div class="testi-author">
+          <div class="testi-avatar">ML</div>
+          <div>
+            <div class="testi-name">Marie-Lou D.</div>
+            <div class="testi-role">Designer freelance</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <p class="testi-quote">« On a privatisé la salle pour notre rétrospective. L'équipe a adoré l'ambiance, et le café fourni était excellent. »</p>
+        <div class="testi-author">
+          <div class="testi-avatar">TR</div>
+          <div>
+            <div class="testi-name">Thomas R.</div>
+            <div class="testi-role">Product Manager, startup tech</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <p class="testi-quote">« Enfin un café où on ne vous regarde pas de travers quand vous restez 3h avec un seul expresso. C'est rare et précieux. »</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SB</div>
+          <div>
+            <div class="testi-name">Sophie B.</div>
+            <div class="testi-role">Rédactrice indépendante</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS & MAP -->
+  <section class="hours" id="horaires">
+    <div class="reveal">
+      <div class="section-tag">Infos pratiques</div>
+      <h2 class="section-title">On vous<br>attend.</h2>
+      <table class="hours-table">
+        <tr><td>Lundi – Vendredi</td><td>7h30 – 20h00</td></tr>
+        <tr class="today"><td>Samedi</td><td>8h30 – 19h00</td></tr>
+        <tr><td>Dimanche</td><td>9h00 – 17h00</td></tr>
+      </table>
+      <p style="margin-top: 1.5rem; font-size: 0.85rem; color: var(--muted);">
+        📍 42 rue de la Roquette, 75011 Paris<br>
+        📞 01 42 XX XX XX · contact@cafeboulot.fr
+      </p>
+    </div>
+    <div class="map-placeholder reveal">
+      <div class="map-pin"></div>
+      <span style="color: var(--roast); font-weight: 500;">42 rue de la Roquette</span>
+      <span style="font-size: 0.75rem;">Paris 11e · Métro Voltaire</span>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="contact">
+    <div class="reveal">
+      <div class="section-tag" style="color: var(--caramel-light);">Réservez votre espace</div>
+      <h2 class="section-title">Prêt à<br>venir <em>bosser</em> ?</h2>
+      <p class="section-text">
+        Pour la salle de réunion ou un événement privé,
+        contactez-nous directement.
+      </p>
+      <a href="mailto:contact@cafeboulot.fr" class="btn-primary" style="display: inline-block;">
+        Prendre contact →
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Café <span>Boulot</span></div>
+    <div>© 2025 Café Boulot · Paris 11e</div>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Mentions légales</a>
+      <a href="#">Contact</a>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
